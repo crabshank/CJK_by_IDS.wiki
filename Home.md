@@ -10,4 +10,5 @@ Notes:
 
 ### Licences: 
 
-'ids.txt' is derived from CHISE project. License follows their terms. 
+* 'ids.txt' is derived from CHISE project. License follows their terms.
+* BabelStone Han derived .svg paths for some components are licensed under the "ARPHIC PUBLIC LICENSE"
